@@ -9,7 +9,7 @@ const cartItems: CartItem[] = [
     { id: 1, name: "Sản phẩm A", price: 100000, quantity: 2 },
     { id: 2, name: "Sản phẩm B", price: 200000, quantity: 1 },
 ];
-export default function shoppingCart() {
+export default function ShoppingCart() {
     const totalPrice = cartItems.reduce((sum, item) => sum + (item.price*item.quantity), 0)
   return (
     <div style={{ width: "400px", margin: "20px auto" }}>

@@ -1,5 +1,5 @@
 import './App.css'
-// import shoppingCart from './component/PTIT_CNTT4_IT104_SESSION19_EXERCISE01/Bai1';
+// import ShoppingCart from './component/PTIT_CNTT4_IT104_SESSION19_EXERCISE01/Bai1';
 // import ComponentRenderCount from './component/PTIT_CNTT4_IT104_SESSION19_EXERCISE03/Bai3';
 // import SimpleForm from './component/PTIT_CNTT4_IT104_SESSION19_EXERCISE04/Bai4';
 // import Slogan from './component/PTIT_CNTT4_IT104_SESSION19_EXERCISE05/Bai5';
@@ -11,15 +11,15 @@ import './App.css'
 export default function App() {
   return(
     <>
-    {/* <shoppingCart></shoppingCart> */}
+    {/* <ShoppingCart></ShoppingCart> */}
     {/* <ComponentRenderCount></ComponentRenderCount> */}
     {/* <SimpleForm></SimpleForm> */}
     {/* <Slogan></Slogan> */}
-    {/* <KeyTracker></KeyTracker>*/}
+    {/* <KeyTracker></KeyTracker> */}
     {/* <ScrollSection></ScrollSection> */}
     {/* <LoginForm></LoginForm> */}
     {/* <AppLanguageChange></AppLanguageChange> */}
     {/* <ItemList></ItemList> */}
     </>
-  )
+  )  
 }

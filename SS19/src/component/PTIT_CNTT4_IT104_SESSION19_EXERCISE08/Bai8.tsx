@@ -36,7 +36,7 @@ export default function LoginForm() {
       const username = (e.target as HTMLFormElement).username.value;
       const password = (e.target as HTMLFormElement).password.value;
 
-      if (username === "admin" && password === "123") {
+      if (username === "Vu Hong Anh" && password === "11092006") {
         dispatch({ type: "LOGIN_SUCCESS" });
       } else {
         dispatch({ type: "LOGIN_ERROR", payload: "Sai tài khoản hoặc mật khẩu" });

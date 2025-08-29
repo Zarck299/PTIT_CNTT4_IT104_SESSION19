@@ -17,7 +17,7 @@ export default function ScrollSection() {
           paddingTop: "80px",
         }}
       >
-        <h1 style={{ fontSize: "36px" }}>🧭 Cuộn tới nội dung</h1>
+        <h1 style={{ fontSize: "36px" }}>Cuộn tới nội dung</h1>
         <button
           onClick={handleScroll}
           style={{
@@ -39,10 +39,6 @@ export default function ScrollSection() {
         <p>Bạn có thể thêm nhiều đoạn như thế này để tăng chiều dài.</p>
         <p>Cuộn trang sẽ mượt mà hơn khi có nhiều nội dung.</p>
         <p>Thêm đoạn giả lập nữa...</p>
-        <p>Thêm đoạn giả lập nữa...</p>
-        <p>Thêm đoạn giả lập nữa...</p>
-        <p>Thêm đoạn giả lập nữa...</p>
-        <p>Thêm đoạn giả lập nữa...</p>
       </div>
 
       {/* Section mục tiêu */}
@@ -56,7 +52,7 @@ export default function ScrollSection() {
           fontSize: "24px",
         }}
       >
-        🎯 Đây là phần nội dung mục tiêu!
+        Đây là phần nội dung mục tiêu!
       </div>
     </div>
   )
